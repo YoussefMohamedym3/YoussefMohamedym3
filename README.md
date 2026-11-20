@@ -47,12 +47,12 @@ AI Engineer with experience developing LLM-powered applications, agentic workflo
 ### AI Engineer — Revenue Recovery Engine
 *January 2026 – Present | Remote*
 
-**Revenue Recovery Engine (RRE)**
+**[Revenue Recovery Engine (RRE)](https://tryrre.com/)**
 
 - Co-developed an event-driven LLM pipeline that analyzes Shopify customer reviews, identifies gaps between product expectations and listings, and recommends evidence-grounded listing edits using Inngest and Supabase (PostgreSQL).
 - Contributed to structured-output validation and developed internal human-annotation tools for reviewing and labeling AI-generated listing recommendations.
 
-**Syntax Instruments**
+**[Syntax Instruments](https://syntaxinstruments.com/)**
 
 - Co-developed a local-first desktop AI application for patent professionals using React, Tauri/Rust, and the Eve agent runtime, contributing across workspace workflows, tool integrations, and its migration to a Berd/Goose-based foundation.
 - Led development of Search Workspace, enabling the AI agent to search and read PDF and DOCX documents using SQLite FTS5/BM25 full-text search and retrieve relevant passages.
